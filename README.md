@@ -9,6 +9,12 @@ Recruiter-safe market-making simulation components. This demonstrates order book
 - Position, spread, and notional risk checks
 - Small deterministic example and tests
 
+## What Recruiters Should Inspect
+
+- Separation between market data normalization, quoting, and risk checks
+- Deterministic tests for spread, position, and notional guardrails
+- Clear boundary between public simulator logic and private production strategy
+
 ## Not Included
 
 - Live exchange credentials or authenticated clients
@@ -25,4 +31,3 @@ pip install -e .[dev]
 pytest
 python -m market_maker_simulator.demo
 ```
-
